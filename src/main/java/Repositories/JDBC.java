@@ -9,7 +9,7 @@ public class JDBC {
         if (cnn == null) {
             String databaseName = "de_thi_5";
             String acc = "sa";
-            String pwd = "anhtt184";
+            String pwd = "AnhTT184@fe.edu.vn";
             try {
                 cnn = DriverManager.getConnection(
                         "jdbc:sqlserver://localhost:1433;trustServerCertificate=true;databaseName=" + databaseName + ";",
