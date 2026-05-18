@@ -7,7 +7,7 @@ public class JDBC {
 
     public static Connection getSqlserverConnection() {
         if (cnn == null) {
-            String databaseName = "de_thi_5";
+            String databaseName = "de_thi_6";
             String acc = "sa";
             String pwd = "anhtt184";
             try {
